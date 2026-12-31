@@ -533,6 +533,7 @@ body.modal-open .toast:not(.show){transform:translate(-50%,-16px)}
   .layout{grid-template-columns:minmax(0,1fr)}
   .col-side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
   .side-guide{grid-column:auto}
+  .kc-sub{white-space:normal;line-height:1.35}
 }
 @media (max-width:900px){
   .hero{flex-direction:column;align-items:flex-start;gap:14px}
@@ -835,6 +836,8 @@ html[data-theme="dark"] .step-item::before{background:var(--surface-3);color:var
 }
 @media (max-width:900px){
   .ex-grid{grid-template-columns:1fr}
+  .p-note,.sl-note{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.4}
+  .sl-lab{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
   .wi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:760px){
