@@ -728,6 +728,7 @@ html[data-theme="dark"] .ruler-val{background:var(--accent);color:var(--accent-o
 /* case table */
 .case-card .card-head,.policy-card .card-head{flex-wrap:wrap}
 .case-scroll,.pol-scroll{margin-top:14px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl-hint{display:none;margin:8px 0 0;font-size:10.5px;font-weight:700;color:var(--faint);text-align:center}
 .case-table{width:100%;border-collapse:separate;border-spacing:0;min-width:640px;font-variant-numeric:tabular-nums}
 .case-table th,.case-table td{padding:9px 8px;text-align:right;font-size:12px;border-bottom:1px solid var(--line);white-space:nowrap}
 .case-table thead th{font-size:10.5px;font-weight:800;color:var(--muted);border-bottom:1px solid var(--line-2);padding-top:0}
@@ -848,6 +849,7 @@ html[data-theme="dark"] .step-item::before{background:var(--surface-3);color:var
   .ruler-zone{font-size:0}
   .ruler-flag{font-size:9px;padding:1px 5px}
   .ruler-mark span{display:none}
+  .tbl-hint{display:block}
   .case-table{min-width:560px}
   .case-table th,.case-table td{padding:8px 6px;font-size:11px}
   .cta-actions{align-items:stretch}
@@ -1089,6 +1091,7 @@ html[data-theme="dark"] .step-item::before{background:var(--surface-3);color:var
         <div class="case-scroll">
           <table class="case-table" id="caseTable" aria-label="8케이스 비교표"></table>
         </div>
+        <p class="tbl-hint" aria-hidden="true">← 표를 좌우로 밀면 모든 열을 볼 수 있어요 →</p>
       </section>
 
       <!-- 정책 기준값 편집 -->
@@ -1103,6 +1106,7 @@ html[data-theme="dark"] .step-item::before{background:var(--surface-3);color:var
         <div class="pol-scroll">
           <table class="case-table pol-table" id="policyTable" aria-label="정책 기준값 편집"></table>
         </div>
+        <p class="tbl-hint" aria-hidden="true">← 표를 좌우로 밀면 안내 문구까지 볼 수 있어요 →</p>
       </section>
 
       <!-- 계산식 검산 예시표 -->
